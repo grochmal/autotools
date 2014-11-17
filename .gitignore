@@ -1,0 +1,28 @@
+# object files and libraries
+*.o
+*.a
+*.la
+*.so
+*.so.*
+
+# autotools stuff
+configure
+config.log
+config.status
+autom4te.cache
+config.h.in
+config.h
+install-sh
+missing
+depcomp
+compile
+jupiter-autoconf/Makefile
+jupiter-autoconf/src/Makefile
+jupiter-automake/aclocal.m4
+jupiter-automake/Makefile
+jupiter-automake/src/Makefile
+jupiter-automake/common/Makefile
+jupiter-automake/Makefile.in
+jupiter-automake/src/Makefile.in
+jupiter-automake/common/Makefile.in
+

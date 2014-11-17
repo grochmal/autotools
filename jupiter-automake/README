@@ -1,7 +1,1 @@
-jupiter - from autoconf book
-============================
-
-This file is soft linked to README.md to be used by web interfaces to the
-repository.  Automake shall distribute both of them (README and README.md) as
-normal files.
-
+README.md

@@ -4,5 +4,5 @@
 int
 print_routine (const char *name);
 
-#endif /* __JUPCOMMON_H */
+#endif  /* __JUPCOMMON_H */
 

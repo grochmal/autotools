@@ -25,4 +25,19 @@ jupiter-automake/common/Makefile
 jupiter-automake/Makefile.in
 jupiter-automake/src/Makefile.in
 jupiter-automake/common/Makefile.in
+jupiter-libtool/aclocal.m4
+jupiter-libtool/Makefile
+jupiter-libtool/src/Makefile
+jupiter-libtool/src/modules/hithere/Makefile
+jupiter-libtool/src/modules/goodbye/Makefile
+jupiter-libtool/include/Makefile
+jupiter-libtool/common/Makefile
+jupiter-libtool/libjup/Makefile
+jupiter-libtool/Makefile.in
+jupiter-libtool/src/Makefile.in
+jupiter-libtool/src/modules/hithere/Makefile.in
+jupiter-libtool/src/modules/goodbye/Makefile.in
+jupiter-libtool/include/Makefile.in
+jupiter-libtool/common/Makefile.in
+jupiter-libtool/libjup/Makefile.in
 

@@ -9,7 +9,7 @@ check_SCRIPTS = greptest.sh
 TESTS = $(check_SCRIPTS)
 
 greptest.sh:
-	echo './jupiter | grep "Hello from .*jupiter!"' > greptest.sh
+	echo './jupiter | grep ".* from .*jupiter!"' > greptest.sh
 	chmod 750 greptest.sh
 
 CLEANFILES = greptest.sh

@@ -1,0 +1,9 @@
+#ifndef __CONFGUARD_H
+#define __CONFGUARD_H
+
+#if HAVE_CONFIG_H
+# include <config.h>
+#endif
+
+#endif  /* __CONFGUARD_H */
+

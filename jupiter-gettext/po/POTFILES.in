@@ -1,0 +1,7 @@
+# List of source files containing translatable strings.
+common/print.c
+libjup/jup_print.c
+src/main.c
+src/modules/hithere/hithere.c
+src/modules/goodbye/goodbye.c
+

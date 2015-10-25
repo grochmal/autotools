@@ -1,0 +1,30 @@
+#ifndef __CONFGUARD_H
+#define __CONFGUARD_H
+
+#if HAVE_CONFIG_H
+# include <config.h>
+#endif
+
+/* gettext */
+#if HAVE_LOCALE_H
+# include <locale.h>
+#else
+# undef ENABLE_NLS
+# define setlocale(category, locale)
+#endif
+
+#if ENABLE_NLS
+# include <libintl.h>
+# define _(string)               gettext(string)
+# define N_(string)              string
+# define P_(singular, plural, n) ngettext(singular, plural, n)
+#else
+# define _(string)  string
+# define N_(string) string
+# define P_(singular, plural, n)  ( 1 == n ? singular : plural )
+# define bindtextdomain(package, directory)
+# define textdomain(domain)
+#endif
+
+#endif  /* __CONFGUARD_H */
+
